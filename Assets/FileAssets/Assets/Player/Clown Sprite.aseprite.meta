@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: f94b496a86c9bc74fa1f9de3915eb236
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  previousAsepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  asepriteImporterSettings:
+    fileImportMode: 1
+    importHiddenLayers: 0
+    layerImportMode: 1
+    defaultPivotSpace: 0
+    defaultPivotAlignment: 7
+    customPivotPosition: {x: 0.5, y: 0.5}
+    spritePadding: 0
+    generateModelPrefab: 1
+    generateAnimationClips: 1
+    addSortingGroup: 1
+    addShadowCasters: 0
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  textureAssetName: 
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+  animatedSpriteImportData:
+  - name: Clown Sprite_Frame_0
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.44444445}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 49
+      y: 47
+      width: 17
+      height: 36
+    spriteID: 815d8805518c93c4e87ae64609ea62f9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 49, y: 47}
+  - name: Clown Sprite_Frame_1
+    originalName: 
+    pivot: {x: 0.40000004, y: -0.44444445}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 133
+      y: 4
+      width: 15
+      height: 36
+    spriteID: f65a6b6a939597e40ae5cec3f9847cda
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 133, y: 4}
+  - name: Clown Sprite_Frame_2
+    originalName: 
+    pivot: {x: 0.4375, y: -0.45714286}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 108
+      y: 87
+      width: 16
+      height: 35
+    spriteID: 5b8bd216895eafb439660426b789821a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 108, y: 87}
+  - name: Clown Sprite_Frame_3
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.47058824}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 92
+      width: 17
+      height: 34
+    spriteID: 884374087f552b74899a2fda11fb4ae3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 83, y: 92}
+  - name: Clown Sprite_Frame_4
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.5}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 108
+      y: 130
+      width: 17
+      height: 32
+    spriteID: fa77fd0efa415814e9bf359c06195016
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 108, y: 130}
+  - name: Clown Sprite_Frame_5
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.47058824}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 134
+      width: 17
+      height: 34
+    spriteID: 70b93d2a2ae8fbd42ad0c89bc4c43983
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 83, y: 134}
+  - name: Clown Sprite_Frame_6
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.47058824}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 176
+      width: 17
+      height: 34
+    spriteID: 00dc4ad41dd247647b87a486cb3877a7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 83, y: 176}
+  - name: Clown Sprite_Frame_7
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.5}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 108
+      y: 170
+      width: 17
+      height: 32
+    spriteID: 645e9e931accee44db829315f0ee1088
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 108, y: 170}
+  - name: Clown Sprite_Frame_8
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.4848485}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 108
+      y: 46
+      width: 17
+      height: 33
+    spriteID: 46c9240ced2aec548a3ce732b841404a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 108, y: 46}
+  - name: Clown Sprite_Frame_9
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.47058824}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 218
+      width: 17
+      height: 34
+    spriteID: 9832378d82d5c0046825d6043c35719d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 83, y: 218}
+  - name: Clown Sprite_Frame_10
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.47222224}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 49
+      y: 91
+      width: 17
+      height: 36
+    spriteID: 4d9c7e2b24926fa41b836ad12876620d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 49, y: 91}
+  - name: Clown Sprite_Frame_11
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.44444445}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 49
+      y: 135
+      width: 17
+      height: 36
+    spriteID: 4b12134b26f720d4fa74c4593cfe29ad
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 49, y: 135}
+  - name: Clown Sprite_Frame_12
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.45714286}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 4
+      width: 17
+      height: 35
+    spriteID: 52e785671cd87574eb33240e484e79c0
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 83, y: 4}
+  - name: Clown Sprite_Frame_13
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.44444445}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 49
+      y: 179
+      width: 17
+      height: 36
+    spriteID: 8e32e97d502cea5448157b11351a7ee2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 49, y: 179}
+  - name: Clown Sprite_Frame_14
+    originalName: 
+    pivot: {x: 0.61538464, y: -0.45714286}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 49
+      y: 4
+      width: 26
+      height: 35
+    spriteID: a46197dfa13710646b92c522f4954fab
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 49, y: 4}
+  - name: Clown Sprite_Frame_15
+    originalName: 
+    pivot: {x: 0.6296296, y: -0.45714286}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 196
+      width: 27
+      height: 35
+    spriteID: 783168be7b1f65240b4ed4223a80d1b1
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 196}
+  - name: Clown Sprite_Frame_16
+    originalName: 
+    pivot: {x: 0.6296296, y: -0.44444445}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 152
+      width: 27
+      height: 36
+    spriteID: 01806edfe712e9f4a8a052ff68df7f52
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 152}
+  - name: Clown Sprite_Frame_17
+    originalName: 
+    pivot: {x: 0.6774193, y: -0.37209302}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 54
+      width: 31
+      height: 43
+    spriteID: eb1de5d72125c5a458d12b44c122fed4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 54}
+  - name: Clown Sprite_Frame_18
+    originalName: 
+    pivot: {x: 0.7297298, y: -0.3809524}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 37
+      height: 42
+    spriteID: 854c97e2a09667044bab966b58e0b538
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+  - name: Clown Sprite_Frame_19
+    originalName: 
+    pivot: {x: 0.6774193, y: -0.30769232}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 105
+      width: 31
+      height: 39
+    spriteID: d273673afdc5ac24ca5ce6d9d44120cd
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 105}
+  - name: Clown Sprite_Frame_20
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.5625}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 108
+      y: 210
+      width: 17
+      height: 32
+    spriteID: e0659cb004f5e2643ab618666df4707c
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 108, y: 210}
+  - name: Clown Sprite_Frame_21
+    originalName: 
+    pivot: {x: 0.4117647, y: -0.5294118}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 108
+      y: 4
+      width: 17
+      height: 34
+    spriteID: b14e15850cb7e9242bc4389335f50e15
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 108, y: 4}
+  - name: Clown Sprite_Frame_22
+    originalName: 
+    pivot: {x: 0.4375, y: -0.43243244}
+    alignment: 9
+    border: {x: 0, y: 0, z: 0, w: 0}
+    rect:
+      serializedVersion: 2
+      x: 83
+      y: 47
+      width: 16
+      height: 37
+    spriteID: f59b95a9d2a7e9c46bd6c43b003260b3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 83, y: 47}
+  spriteSheetImportData: []
+  asepriteLayers:
+  - layerIndex: 0
+    guid: 1623206572
+    name: Clown Sprite
+    layerFlags: 0
+    layerType: 0
+    blendMode: 0
+    cells:
+    - name: Clown Sprite_Frame_0
+      frameIndex: 0
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 36
+      spriteId: 815d8805518c93c4e87ae64609ea62f9
+    - name: Clown Sprite_Frame_1
+      frameIndex: 1
+      cellRect:
+        x: 26
+        y: 16
+        width: 15
+        height: 36
+      spriteId: f65a6b6a939597e40ae5cec3f9847cda
+    - name: Clown Sprite_Frame_2
+      frameIndex: 2
+      cellRect:
+        x: 25
+        y: 16
+        width: 16
+        height: 35
+      spriteId: 5b8bd216895eafb439660426b789821a
+    - name: Clown Sprite_Frame_3
+      frameIndex: 3
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 34
+      spriteId: 884374087f552b74899a2fda11fb4ae3
+    - name: Clown Sprite_Frame_4
+      frameIndex: 4
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 32
+      spriteId: fa77fd0efa415814e9bf359c06195016
+    - name: Clown Sprite_Frame_5
+      frameIndex: 5
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 34
+      spriteId: 70b93d2a2ae8fbd42ad0c89bc4c43983
+    - name: Clown Sprite_Frame_6
+      frameIndex: 6
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 34
+      spriteId: 00dc4ad41dd247647b87a486cb3877a7
+    - name: Clown Sprite_Frame_7
+      frameIndex: 7
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 32
+      spriteId: 645e9e931accee44db829315f0ee1088
+    - name: Clown Sprite_Frame_8
+      frameIndex: 8
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 33
+      spriteId: 46c9240ced2aec548a3ce732b841404a
+    - name: Clown Sprite_Frame_9
+      frameIndex: 9
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 34
+      spriteId: 9832378d82d5c0046825d6043c35719d
+    - name: Clown Sprite_Frame_10
+      frameIndex: 10
+      cellRect:
+        x: 25
+        y: 17
+        width: 17
+        height: 36
+      spriteId: 4d9c7e2b24926fa41b836ad12876620d
+    - name: Clown Sprite_Frame_11
+      frameIndex: 11
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 36
+      spriteId: 4b12134b26f720d4fa74c4593cfe29ad
+    - name: Clown Sprite_Frame_12
+      frameIndex: 12
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 35
+      spriteId: 52e785671cd87574eb33240e484e79c0
+    - name: Clown Sprite_Frame_13
+      frameIndex: 13
+      cellRect:
+        x: 25
+        y: 16
+        width: 17
+        height: 36
+      spriteId: 8e32e97d502cea5448157b11351a7ee2
+    - name: Clown Sprite_Frame_14
+      frameIndex: 14
+      cellRect:
+        x: 16
+        y: 16
+        width: 26
+        height: 35
+      spriteId: a46197dfa13710646b92c522f4954fab
+    - name: Clown Sprite_Frame_15
+      frameIndex: 15
+      cellRect:
+        x: 15
+        y: 16
+        width: 27
+        height: 35
+      spriteId: 783168be7b1f65240b4ed4223a80d1b1
+    - name: Clown Sprite_Frame_16
+      frameIndex: 16
+      cellRect:
+        x: 15
+        y: 16
+        width: 27
+        height: 36
+      spriteId: 01806edfe712e9f4a8a052ff68df7f52
+    - name: Clown Sprite_Frame_17
+      frameIndex: 17
+      cellRect:
+        x: 11
+        y: 16
+        width: 31
+        height: 43
+      spriteId: eb1de5d72125c5a458d12b44c122fed4
+    - name: Clown Sprite_Frame_18
+      frameIndex: 18
+      cellRect:
+        x: 5
+        y: 16
+        width: 37
+        height: 42
+      spriteId: 854c97e2a09667044bab966b58e0b538
+    - name: Clown Sprite_Frame_19
+      frameIndex: 19
+      cellRect:
+        x: 11
+        y: 12
+        width: 31
+        height: 39
+      spriteId: d273673afdc5ac24ca5ce6d9d44120cd
+    - name: Clown Sprite_Frame_20
+      frameIndex: 20
+      cellRect:
+        x: 25
+        y: 18
+        width: 17
+        height: 32
+      spriteId: e0659cb004f5e2643ab618666df4707c
+    - name: Clown Sprite_Frame_21
+      frameIndex: 21
+      cellRect:
+        x: 25
+        y: 18
+        width: 17
+        height: 34
+      spriteId: b14e15850cb7e9242bc4389335f50e15
+    - name: Clown Sprite_Frame_22
+      frameIndex: 22
+      cellRect:
+        x: 25
+        y: 16
+        width: 16
+        height: 37
+      spriteId: f59b95a9d2a7e9c46bd6c43b003260b3
+    linkedCells: []
+    parentIndex: -1
+  platformSettings: []
+  secondarySpriteTextures: []
+  spritePackingTag: 
+  canvasSize: {x: 64, y: 64}
